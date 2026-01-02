@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+ <session-factory>
+
+  <property name="hibernate.connection.driver_class">
+      com.mysql.cj.jdbc.Driver
+  </property>
+
+  <property name="hibernate.connection.url">
+      jdbc:mysql://localhost:3306/mineops
+  </property>
+
+  <property name="hibernate.connection.username">root</property>
+  <property name="hibernate.connection.password">Vaishali@2007</property>
+
+  <property name="hibernate.dialect">
+      org.hibernate.dialect.MySQL8Dialect
+  </property>
+
+  <property name="hibernate.show_sql">true</property>
+
+  <!-- 🔥 CRITICAL FIX -->
+  <property name="hibernate.hbm2ddl.auto">validate</property>
+
+  <mapping class="com.mining.entity.MineSite"/>
+  <mapping class="com.mining.entity.Equipment"/>
+  <mapping class="com.mining.entity.Worker"/>
+  <mapping class="com.mining.entity.ShiftLog"/>
+  <mapping class="com.mining.entity.ProductionLog"/>
+  <mapping class="com.mining.entity.EquipmentUsage"/>
+  <mapping class="com.mining.entity.SafetyIncident"/>
+
+ </session-factory>
+</hibernate-configuration>
